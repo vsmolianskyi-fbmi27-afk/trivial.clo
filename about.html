@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Про бренд — Trivial Clo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Trivial Clo">
+        <div class="brand__logo">Trivial Clo</div>
+        <div class="brand__tag" data-ua="мінімалізм • комфорт • місто" data-en="minimal • comfort • city"></div>
+      </a>
+
+      <nav id="nav" class="nav" aria-label="Навігація">
+        <a href="index.html" data-ua="Головна" data-en="Home"></a>
+        <a href="about.html" aria-current="page" data-ua="Про бренд" data-en="About"></a>
+        <a href="contacts.html" data-ua="Контакти" data-en="Contacts"></a>
+      </nav>
+
+      <div class="actions">
+        <button id="langBtn" class="btn icon-btn" type="button" aria-label="Перемикач мови">EN</button>
+        <button id="burger" class="btn icon-btn burger" type="button" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <button class="btn" id="moreBtn" type="button" data-ua="Показати більше" data-en="Show more"></button>
+
+<div id="moreText" hidden>
+  <p class="small" data-ua="Ми використовуємо якісні матеріали та підтримуємо свідоме споживання."
+     data-en="We use quality materials and support conscious consumption."></p>
+</div>
+
+    <div class="container">
+      <h1 class="h1" style="font-size:38px" data-ua="Про Trivial Clo" data-en="About Trivial Clo"></h1>
+
+      <div class="grid-3" style="grid-template-columns: 1.2fr 0.8fr 0.8fr;">
+        <article class="card">
+          <h2 class="section-title" data-ua="Ідея" data-en="Idea"></h2>
+          <p data-ua="Сайт-візитівка бренду, що поєднує мінімалізм, комфорт і міську естетику."
+             data-en="A brand landing site combining minimalism, comfort, and city aesthetics."></p>
+        </article>
+
+        <article class="card">
+          <h2 class="section-title" data-ua="Місія" data-en="Mission"></h2>
+          <p data-ua="Презентувати Trivial Clo як стильний, екологічний та доступний бренд."
+             data-en="Present Trivial Clo as a stylish, eco-aware, and accessible brand."></p>
+        </article>
+
+        <article class="card">
+          <h2 class="section-title" data-ua="ЦА" data-en="Audience"></h2>
+          <ul style="margin:0; padding-left:18px; color: var(--muted);">
+            <li data-ua="Молодь 18–25" data-en="Youth 18–25"></li>
+            <li data-ua="25–35, якість/екологічність" data-en="25–35, quality/eco"></li>
+            <li data-ua="Інфлюенсери/стилісти" data-en="Influencers/stylists"></li>
+          </ul>
+        </article>
+      </div>
+
+      <section class="section" style="padding-top:22px;">
+        <h2 class="section-title" data-ua="Конкурентні переваги" data-en="Advantages"></h2>
+        <div class="grid-3">
+          <div class="card"><strong data-ua="Мінімалістичний дизайн" data-en="Minimal design"></strong><p data-ua="Фокус на формі та деталях." data-en="Focus on shape and details."></p></div>
+          <div class="card"><strong data-ua="Українське виробництво" data-en="Made in Ukraine"></strong><p data-ua="Якісні матеріали та контроль." data-en="Quality materials and control."></p></div>
+          <div class="card"><strong data-ua="Свідоме споживання" data-en="Conscious choice"></strong><p data-ua="Підхід до стилю без зайвого." data-en="Style without excess."></p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand__logo">Trivial Clo</div>
+        <div class="small" data-ua="Контакти та соцмережі — на сторінці Контакти" data-en="Contacts & social — see Contacts page"></div>
+      </div>
+      <div class="small" data-ua="© 2025 Trivial Clo." data-en="© 2025 Trivial Clo."></div>
+    </div>
+  </footer>
+
+  <button id="toTop" class="btn icon-btn to-top" type="button" aria-label="Повернутись угору">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

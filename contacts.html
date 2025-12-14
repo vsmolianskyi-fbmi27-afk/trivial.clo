@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Контакти — Trivial Clo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Trivial Clo">
+        <div class="brand__logo">Trivial Clo</div>
+        <div class="brand__tag" data-ua="мінімалізм • комфорт • місто" data-en="minimal • comfort • city"></div>
+      </a>
+
+      <nav id="nav" class="nav" aria-label="Навігація">
+        <a href="index.html" data-ua="Головна" data-en="Home"></a>
+        <a href="about.html" data-ua="Про бренд" data-en="About"></a>
+        <a href="contacts.html" aria-current="page" data-ua="Контакти" data-en="Contacts"></a>
+      </nav>
+
+      <div class="actions">
+        <button id="langBtn" class="btn icon-btn" type="button" aria-label="Перемикач мови">EN</button>
+        <button id="burger" class="btn icon-btn burger" type="button" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="h1" style="font-size:38px" data-ua="Контакти" data-en="Contacts"></h1>
+
+      <div class="grid-3" style="grid-template-columns: 1fr 1fr 1fr;">
+        <div class="card">
+          <h2 class="section-title" data-ua="Зв’язок" data-en="Reach us"></h2>
+          <p class="small">Email: trivial.clo@gmail.com</p>
+          <p class="small">Phone: +380 50-776-89-19</p>
+          <div style="display:flex; gap:10px; margin-top:10px;">
+            <a class="btn" href="#" aria-label="Instagram">Instagram</a>
+            <a class="btn" href="#" aria-label="Telegram">Telegram</a>
+          </div>
+        </div>
+
+        <div class="card" style="grid-column: span 2;">
+          <h2 class="section-title" data-ua="Форма зворотного зв’язку" data-en="Contact form"></h2>
+
+          <form id="contactForm" class="form" novalidate>
+            <div class="field" data-field="name">
+              <label for="name" data-ua="Ім’я" data-en="Name"></label>
+              <input id="name" name="name" type="text" placeholder="Ваше ім’я" />
+              <div class="error" data-ua="Мінімум 2 символи." data-en="At least 2 characters."></div>
+            </div>
+
+            <div class="field" data-field="email">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="name@email.com" />
+              <div class="error" data-ua="Введіть коректний email." data-en="Enter a valid email."></div>
+            </div>
+
+            <div class="field" data-field="message">
+              <label for="message" data-ua="Повідомлення" data-en="Message"></label>
+              <textarea id="message" name="message" placeholder="Напишіть ваше питання..."></textarea>
+              <div class="error" data-ua="Мінімум 10 символів." data-en="At least 10 characters."></div>
+            </div>
+
+            <button class="btn btn-primary" type="submit" data-ua="Надіслати" data-en="Send"></button>
+          </form>
+        </div>
+      </div>
+  </footer>
+
+  <button id="toTop" class="btn icon-btn to-top" type="button" aria-label="Повернутись угору">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

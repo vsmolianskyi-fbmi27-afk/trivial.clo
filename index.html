@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trivial Clo — Сайт-візитівка</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Trivial Clo">
+        <div class="brand__logo">Trivial Clo</div>
+        <div class="brand__tag" data-ua="мінімалізм • комфорт • місто" data-en="minimal • comfort • city"></div>
+      </a>
+
+      <nav id="nav" class="nav" aria-label="Навігація">
+        <a href="index.html" aria-current="page" data-ua="Головна" data-en="Home"></a>
+        <a href="about.html" data-ua="Про бренд" data-en="About"></a>
+        <a href="contacts.html" data-ua="Контакти" data-en="Contacts"></a>
+      </nav>
+
+      <div class="actions">
+        <button id="langBtn" class="btn icon-btn" type="button" aria-label="Перемикач мови">EN</button>
+        <button id="themeBtn" class="btn icon-btn" type="button" aria-label="Змінити тему">☾</button>
+        <button id="burger" class="btn icon-btn burger" type="button" aria-label="Відкрити меню" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <h1 class="h1" data-ua="Trivial Clo — сучасний український бренд" data-en="Trivial Clo — a modern Ukrainian brand"></h1>
+          <p class="lead" data-ua="Мінімалізм, комфорт і міська естетика. Показуємо колекції та нові релізи."
+             data-en="Minimalism, comfort, and city aesthetics. Explore collections and new releases."></p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="about.html" data-ua="Дізнатися більше" data-en="Learn more"></a>
+            <a class="btn" href="contacts.html" data-ua="Зв’язатися" data-en="Contact"></a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="images/new collection.avif" alt="New collection Trivial.clo" />
+          <div class="badge" data-ua="Новий реліз — скоро" data-en="New drop — soon"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-ua="Нова колекція" data-en="New collection"></h2>
+
+        <div class="grid-3">
+          <article class="card product">
+            <div class="product-img">
+              <img src="images/1-1-3-768x768.webp" alt="Oversize Hoodie" />
+            </div>
+            <div>
+              <h3 data-ua="Oversize Hoodie" data-en="Oversize Hoodie"></h3>
+              <div class="meta" data-ua="Деталі видно при наведенні" data-en="Hover to see details"></div>
+            </div>
+          </article>
+
+          <article class="card product">
+            <div class="product-img">
+              <img src="images/tee.png" alt="Minimal Tee" />
+            </div>
+            <div>
+              <h3 data-ua="Minimal Tee" data-en="Minimal Tee"></h3>
+              <div class="meta" data-ua="Міський базовий стиль" data-en="City-ready basics"></div>
+            </div>
+          </article>
+
+          <article class="card product">
+            <div class="product-img">
+              <img src="images/pants.avif" alt="Street Pants" />
+            </div>
+            <div>
+              <h3 data-ua="Street Pants" data-en="Street Pants"></h3>
+              <div class="meta" data-ua="Комфорт на щодень" data-en="Everyday comfort"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+
+    <div>
+      <div class="brand__logo">Trivial Clo</div>
+      <div class="small" data-ua="Український бренд одягу" data-en="Ukrainian clothing brand"></div>
+    </div>
+
+    <div>
+      <div class="small" data-ua="Соцмережі" data-en="Social"></div>
+      <div style="display:flex; gap:10px; margin-top:6px;">
+        <a class="btn" href="#" aria-label="Instagram">Instagram</a>
+        <a class="btn" href="#" aria-label="Telegram">Telegram</a>
+      </div>
+    </div>
+
+    <div class="small">
+      Дата: <span id="today"></span>
+    </div>
+
+    <div class="small"
+      data-ua="© 2025 Trivial Clo. Усі права захищені."
+      data-en="© 2025 Trivial Clo. All rights reserved.">
+    </div>
+
+  </div>
+</footer>
+
+  <button id="toTop" class="btn icon-btn to-top" type="button" aria-label="Повернутись угору">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
